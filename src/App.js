@@ -105,3 +105,5 @@ function App() {
 }
 
 export default App;
+
+<h1>QuickCart 🛒</h1>
